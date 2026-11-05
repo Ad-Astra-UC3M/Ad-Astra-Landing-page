@@ -5,9 +5,9 @@ import carryTheRocket from "../../../assets/about/carry-the-rocket.png";
 import planTheOrbit from "../../../assets/about/plan-the-orbit.png";
 import sharedHorizon from "../../../assets/about/shared-horizon.png";
 
-//import meetGreet from "../../../assets/events/meet-greet.jpg";
-//import bootcamp from "../../../assets/events/bootcamp.jpg";
-//import workshop from "../../../assets/events/workshop.jpg";
+import burguers from "../../../assets/events/burguers.jpg";
+import cami from "../../../assets/events/cami.jpg";
+import presentacion from "../../../assets/events/presentacion.jpg";
 //import team from "../../../assets/events/team.jpg";
 //import launch from "../../../assets/events/launch.jpg";
 
@@ -19,9 +19,9 @@ import { getSponsorEmailLink, sectionLinks } from "../../../data/siteLinks";
 
 const illustrations = [
 	{ src: brandPoster, surface: "light", alt: "" },
-	{ src: buildTogether, surface: "light", alt: "", padded: true },
-	{ src: carryTheRocket, surface: "night", alt: "", padded: true },
-	{ src: planTheOrbit, surface: "night", alt: "", padded: true },
+	{ src: burguers, surface: "light", alt: "", padded: true },
+	{ src: cami, surface: "night", alt: "", padded: true },
+	{ src: presentacion, surface: "night", alt: "", padded: true },
 	{ src: sharedHorizon, surface: "light", alt: "", padded: true },
 ];
 
