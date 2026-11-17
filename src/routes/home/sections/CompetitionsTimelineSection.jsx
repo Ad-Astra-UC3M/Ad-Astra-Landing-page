@@ -1,5 +1,4 @@
 import { ArrowUpRightIcon, CheckIcon } from "lucide-react";
-import { Link } from "react-router";
 import { Timeline } from "../../../components/ui/Timeline";
 
 // Cambiar por completado y meter imágenes
@@ -20,11 +19,11 @@ const competitions = [
         title="Meet & Greet"
         schedule="11 de septiembre de 2026 · 13:30–15:30"
         location="Jardines Centrales · UC3M · Campus de Leganés"
-        instagramUrl="https://www.instagram.com/reel/DdJ3o5ooEZn/?mdxt=MzRlODBiNWFlZA==&srtk=MzRlODBiNWFlZA=="
+        socialPlatform="Instagram"
+        socialUrl="https://www.instagram.com/reel/DdJ3o5ooEZn/?mdxt=MzRlODBiNWFlZA==&srtk=MzRlODBiNWFlZA=="
       >
         Conoce a Ad Astra con diana de aviones de papel, beerpong sin alcohol y
         trivia aeroespacial. 100 hamburguesas gratis, hasta agotar existencias.
-        compe
       </EventEntry>
     ),
   },
@@ -36,9 +35,10 @@ const competitions = [
         title="Boot camps Ad Astra"
         schedule="15–17 de septiembre de 2026 · 11:00–13:00 o 15:00–17:00"
         location="UC3M · Campus de Leganés y Getafe"
-        instagramUrl="https://www.linkedin.com/posts/ad-astra-uc3m_adastra-uc3m-aerospaceengineering-activity-7506428578608119808-oi84"
+        socialPlatform="LinkedIn"
+        socialUrl="https://www.linkedin.com/posts/ad-astra-uc3m_adastra-uc3m-aerospaceengineering-activity-7506428578608119808-oi84"
       >
-        Rocket A4 el día 15, Jet Engine el 16 y Model Satellite el 17 en Leganés.
+        Ascend A4 el día 15, Jet Engine el 16 y Model Satellite el 17 en Leganés.
         Eventos, Media, Partners e IT el día 17 en Getafe. Elige tu bootcamp y
         turno de mañana o tarde.
       </EventEntry>
@@ -60,11 +60,11 @@ const competitions = [
     ),
   },
   {
-    id: "rocket-a4-2027",
+    id: "ascend-a4-2027",
     title: "2027",
     content: (
       <CompetitionEntry
-        project="Rocket A4"
+        project="Ascend A4"
         status="Objetivo de competición"
         competition="TEKNOFEST Rocket Competition"
         detail="Categoría internacional A4"
@@ -123,7 +123,8 @@ function EventEntry({
   location,
   status = "Inscripciones abiertas",
   completed = true,
-  instagramUrl,
+  socialPlatform,
+  socialUrl,
   children,
 }) {
   return (
@@ -141,15 +142,15 @@ function EventEntry({
       <p className="mt-4 text-sm font-semibold text-brand-primary">{schedule}</p>
       <p className="mt-3 text-sm font-medium text-brand-ink/65">{location}</p>
 
-      {instagramUrl && (
+      {socialUrl && (
         <a
           className={linkClasses}
-          href={instagramUrl}
+          href={socialUrl}
           target="_blank"
           rel="noopener noreferrer"
-          aria-label={`Ver la publicación de Instagram sobre ${title}`}
+          aria-label={`Ver la publicación de ${socialPlatform} sobre ${title}`}
         >
-          Ver en Instagram
+          Ver en {socialPlatform}
           <span aria-hidden="true" className={arrowClasses}>
             <ArrowUpRightIcon />
           </span>
