@@ -62,20 +62,20 @@ export default function Navbar() {
 	return (
 		<header
 			onClickCapture={handleNavigationClick}
-			className={`fixed top-0 left-0 right-0 z-999 flex h-16 w-[90%] items-center m-auto bg-astra-cream text-brand-ink px-4 md:px-8 rounded-lg border my-4 
+			className={`fixed top-0 left-0 right-0 z-999 flex h-16 w-[90%] items-center gap-2 m-auto bg-astra-cream text-brand-ink px-4 md:px-8 min-[890px]:gap-0 rounded-lg border my-4
 			transition-transform duration-300 ${hidden ? "-translate-y-2/1" : "translate-y-0"}`}
 		>
-			<div className="flex h-full flex-1 items-center justify-start">
+			<div className="flex h-full min-w-0 flex-1 items-center justify-start">
 				<Link
 					to={sectionLinks.home}
-					className="flex h-full flex-1 items-center justify-start"
+					className="flex h-full min-w-0 flex-1 items-center justify-start"
 				>
 					<img
 						src={LogoMark}
 						alt="Ad Astra UC3M"
 						width="180"
 						height="50"
-						className="h-10 w-auto"
+						className="h-10 w-auto object-contain object-left"
 					/>
 				</Link>
 			</div>
@@ -118,7 +118,7 @@ export function DesktopNavbar() {
 
 export function MobileNavbar() {
 	return (
-		<div className="flex items-center gap-4">
+		<div className="flex items-center gap-1.5 sm:gap-4">
 			<JoinButton />
 			<HamburgerMenu links={navItems} />
 		</div>
@@ -131,7 +131,7 @@ function JoinButton() {
 			to={sectionLinks.join}
 			className={[
 				navLinkClassName,
-				"bg-brand-ink px-4 py-2 text-brand-surface rounded-lg",
+				"min-h-11 shrink-0 whitespace-nowrap rounded-lg bg-brand-ink px-3 py-2 text-sm text-brand-surface sm:px-4 sm:text-base min-[890px]:min-h-0",
 			].join(" ")}
 		>
 			Únete

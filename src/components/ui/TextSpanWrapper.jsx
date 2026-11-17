@@ -14,6 +14,7 @@ export default function TextSpanWrapper({
     makeSmall = false,
     animateOnLoad = false,
     animateOnViewport = false,
+    collapseWhitespace = false,
     className = '',
     classname = '',
     ...headingProps
@@ -135,6 +136,7 @@ export default function TextSpanWrapper({
         >
             {textGroups.map((group) => {
                 if (group.isWhitespace) {
+                    if (collapseWhitespace) return ' '
                     return (
                         <span
                             key={group.key}
