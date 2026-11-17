@@ -10,8 +10,8 @@ const navItems = [
 				to: projectLinks["sigma"] 
 			},
 			{
-				label: "Rocket A4",
-				to: projectLinks["rocket-a4"],
+				label: "Ascend A4",
+				to: projectLinks["ascend-a4"],
 			},
 			{
 				label: "Jet Engine",

@@ -26,8 +26,12 @@ const router = createBrowserRouter([
                 element: <Navigate to="/?project=sigma#projects" replace />,
             },
             {
+                path: "projects/ascend-a4",
+                element: <Navigate to="/?project=ascend-a4#projects" replace />,
+            },
+            {
                 path: "projects/rocket-a4",
-                element: <Navigate to="/?project=rocket-a4#projects" replace />,
+                element: <Navigate to="/?project=ascend-a4#projects" replace />,
             },
             {
                 path: "projects/jet-engine",

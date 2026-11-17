@@ -34,7 +34,8 @@ const cardVariants = {
 export default function ProjectsPreviewSection() {
 	const location = useLocation();
 	const navigate = useNavigate();
-	const selectedSlug = new URLSearchParams(location.search).get("project");
+	const requestedSlug = new URLSearchParams(location.search).get("project");
+	const selectedSlug = requestedSlug === "rocket-a4" ? "ascend-a4" : requestedSlug;
 	const selectedProject = projectsPreviewData.find(
 		(project) => project.slug === selectedSlug,
 	);
@@ -99,13 +100,21 @@ function ProjectCard({ projectData, onOpen }) {
 			variants={cardVariants}
 			className="flex h-full flex-col  gap-6 rounded-lg border border-brand-soft/45 bg-brand-surface p-4 text-brand-ink sm:p-6"
 		>
-			<figure className="relative overflow-hidden rounded-lg">
-				<img
-					src={projectData.image.route}
-					alt={projectData.image.alt}
-					className="aspect-16/10 w-full object-cover"
-					loading="lazy"
-				/>
+			<figure className="relative aspect-16/10 overflow-hidden rounded-lg">
+				<button
+					type="button"
+					onClick={() => onOpen(projectData)}
+					aria-label={`Abrir detalles de ${projectData.projectName}`}
+					aria-haspopup="dialog"
+					className="absolute inset-0 block w-full cursor-pointer rounded-lg text-left focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-accent focus-visible:ring-offset-2"
+				>
+					<img
+						src={projectData.image.route}
+						alt={projectData.image.alt}
+						className="h-full w-full object-cover"
+						loading="lazy"
+					/>
+				</button>
 				<figcaption className="absolute bottom-3 left-3 font-mono text-xs tracking-wide text-brand-surface/70">
 					VISUAL CONCEPTUAL
 				</figcaption>

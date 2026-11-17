@@ -52,57 +52,9 @@ export const projectsPreviewData = [
 		],
 	},
 	{
-		slug: "rocket-a4",
-		image: { route: rocketA4Image, alt: "Concepto visual de Rocket A4" },
-		topHeading: "02 · COHETERÍA",
-		projectName: "ROCKET A4",
-		longName: "Cohete universitario de competición",
-		slogan: "UNA MISIÓN COMPLETA EXIGE QUE CADA SISTEMA FUNCIONE COMO UNO.",
-		description:
-			"Rocket A4 integra estructura, aviónica, recuperación del vehículo y carga útil independiente para preparar una misión de competición por encima de 2.400 metros.",
-		mission:
-			"ROCKET A4 convierte un objetivo de vuelo en un ejercicio de integración: estructura, aviónica, recuperación y carga útil deben responder como un solo sistema. El concepto se orienta al reto A4 International de TEKNOFEST 2027; el motor lo aporta la organización.",
-		whyItMatters:
-			"Integra estructura, aviónica, recuperación del vehículo y carga útil independiente en un reto de ingeniería de extremo a extremo.",
-		metrics: [
-			{
-				icon: "rocket",
-				value: ">2.400 m",
-				label: "Apogeo mínimo",
-				status: "Requisito de competición",
-			},
-			{
-				icon: "move-3d",
-				value: "2,85 m",
-				label: "Geometría",
-				status: "Diseñado / modelado",
-			},
-		],
-		keywords: ["Aerodinámica", "Aviónica propia", "Recuperación"],
-		fronts: [
-			{ label: "Aerodinámica", icon: "wind" },
-			{ label: "Aviónica", icon: "circuit-board" },
-			{ label: "Recuperación", icon: "umbrella" },
-		],
-		audiences: [
-			{
-				title: "Si eres estudiante",
-				icon: "graduation-cap",
-				description:
-					"Participa en aerodinámica y estructuras, simulación de trayectoria, electrónica embarcada, software, recuperación o carga útil. Cada decisión se conecta con el comportamiento de toda la misión.",
-			},
-			{
-				title: "Si quieres colaborar",
-				icon: "handshake",
-				description:
-					"Una alianza en herramientas de simulación y análisis puede convertir el CAD, los cálculos y el código preliminares en decisiones verificadas antes de fabricar y ensayar.",
-			},
-		],
-	},
-	{
 		slug: "jet-engine",
 		image: { route: jetEngineImage, alt: "Concepto visual de Jet Engine" },
-		topHeading: "03 · PROPULSIÓN",
+		topHeading: "02 · PROPULSIÓN",
 		projectName: "JET ENGINE",
 		longName: "Diseño y simulación de componentes de turbojet",
 		slogan: "LA PROPULSIÓN EMPIEZA MUCHO ANTES DEL ENCENDIDO.",
@@ -147,4 +99,52 @@ export const projectsPreviewData = [
 			},
 		],
 	},
+	{
+		slug: "ascend-a4",
+		image: { route: rocketA4Image, alt: "Concepto visual de Ascend A4" },
+		topHeading: "03 · COHETERÍA",
+		projectName: "ASCEND A4",
+		longName: "Cohete universitario de competición",
+		slogan: "UNA MISIÓN COMPLETA EXIGE QUE CADA SISTEMA FUNCIONE COMO UNO.",
+		description:
+			"Ascend A4 integra estructura, aviónica, recuperación del vehículo y carga útil independiente para preparar una misión de competición por encima de 2.400 metros.",
+		mission:
+			"ASCEND A4 convierte un objetivo de vuelo en un ejercicio de integración: estructura, aviónica, recuperación y carga útil deben responder como un solo sistema. El concepto se orienta al reto A4 International de TEKNOFEST 2027; el motor lo aporta la organización.",
+		whyItMatters:
+			"Integra estructura, aviónica, recuperación del vehículo y carga útil independiente en un reto de ingeniería de extremo a extremo.",
+		metrics: [
+			{
+				icon: "rocket",
+				value: ">2.400 m",
+				label: "Apogeo mínimo",
+				status: "Requisito de competición",
+			},
+			{
+				icon: "move-3d",
+				value: "2,85 m",
+				label: "Geometría",
+				status: "Diseñado / modelado",
+			},
+		],
+		keywords: ["Aerodinámica", "Aviónica propia", "Recuperación"],
+		fronts: [
+			{ label: "Aerodinámica", icon: "wind" },
+			{ label: "Aviónica", icon: "circuit-board" },
+			{ label: "Recuperación", icon: "umbrella" },
+		],
+		audiences: [
+			{
+				title: "Si eres estudiante",
+				icon: "graduation-cap",
+				description:
+					"Participa en aerodinámica y estructuras, simulación de trayectoria, electrónica embarcada, software, recuperación o carga útil. Cada decisión se conecta con el comportamiento de toda la misión.",
+			},
+			{
+				title: "Si quieres colaborar",
+				icon: "handshake",
+				description:
+					"Una alianza en herramientas de simulación y análisis puede convertir el CAD, los cálculos y el código preliminares en decisiones verificadas antes de fabricar y ensayar.",
+			},
+		],
+	}
 ];

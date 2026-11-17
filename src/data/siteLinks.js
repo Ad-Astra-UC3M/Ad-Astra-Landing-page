@@ -9,7 +9,7 @@ export const sectionLinks = {
 
 export const projectLinks = {
 	sigma: "/?project=sigma#projects",
-	"rocket-a4": "/?project=rocket-a4#projects",
+	"ascend-a4": "/?project=ascend-a4#projects",
 	"jet-engine": "/?project=jet-engine#projects",
 };
 

@@ -13,7 +13,7 @@ const ROUTE_TITLES = {
   "/": HOME_TITLE,
   "/projects": `Proyectos | ${SITE_NAME}`,
   "/projects/sigma": `Proyecto SIGMA | ${SITE_NAME}`,
-  "/projects/rocket-a4": `Rocket A4 | ${SITE_NAME}`,
+  "/projects/ascend-a4": `Ascend A4 | ${SITE_NAME}`,
   "/projects/jet-engine": `Jet Engine | ${SITE_NAME}`,
   "/team": `Equipo | ${SITE_NAME}`,
   "/join": "Formulario de inscripción al Bootcamp Ad Astra UC3M",
