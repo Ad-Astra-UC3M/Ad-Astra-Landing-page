@@ -25,7 +25,7 @@ const navItems = [
 		],
 	},
 	{ label: "Sponsors", to: sectionLinks.sponsors },
-	{ label: "Equipo", to: sectionLinks.about },
+	{ label: "Equipo", to: sectionLinks.team },
 	{ label: "Redes sociales", children: socialLinks },
 ];
 

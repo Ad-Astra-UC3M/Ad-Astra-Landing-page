@@ -10,6 +10,7 @@ import RegistrationPrivacyPolicyPage from "../routes/inscripcion/RegistrationPri
 import JoinPage from "../routes/join/JoinPage.jsx";
 import WhatsAppJoinPage from "../routes/whatsapp/WhatsAppJoinPage.jsx";
 import SponsorsPage from "../routes/sponsors/SponsorsPage.jsx";
+import TeamPage from "../routes/team/TeamPage.jsx";
 
 const router = createBrowserRouter([
     {
@@ -32,7 +33,7 @@ const router = createBrowserRouter([
                 path: "projects/jet-engine",
                 element: <Navigate to="/?project=jet-engine#projects" replace />,
             },
-            { path: "team", element: <Navigate to="/#about" replace /> },
+            { path: "team", element: <TeamPage /> },
             { path: "join", element: <JoinPage /> },
             { path: "unirse-whatsapp", element: <WhatsAppJoinPage /> },
             { path: "sponsors", element: <SponsorsPage /> },

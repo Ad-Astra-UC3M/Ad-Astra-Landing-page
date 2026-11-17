@@ -3,6 +3,7 @@ export const sectionLinks = {
 	projects: "/#projects",
 	sponsors: "/sponsors",
 	about: "/#about",
+	team: "/team",
 	join: "/join",
 };
 
