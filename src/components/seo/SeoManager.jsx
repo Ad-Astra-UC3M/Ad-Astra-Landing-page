@@ -13,19 +13,24 @@ const ROUTE_TITLES = {
   "/": HOME_TITLE,
   "/projects": `Proyectos | ${SITE_NAME}`,
   "/projects/sigma": `Proyecto SIGMA | ${SITE_NAME}`,
-  "/projects/rocket-a4": `Rocket A4 | ${SITE_NAME}`,
+  "/projects/ascend-a4": `Ascend A4 | ${SITE_NAME}`,
   "/projects/jet-engine": `Jet Engine | ${SITE_NAME}`,
   "/team": `Equipo | ${SITE_NAME}`,
   "/join": "Formulario de inscripción al Bootcamp Ad Astra UC3M",
+  "/space-forum": `Inscripción al Space Forum | ${SITE_NAME}`,
   "/unirse-whatsapp": `Únete a WhatsApp | ${SITE_NAME}`,
   "/sponsors": `Colabora con Ad Astra | ${SITE_NAME}`,
   "/bootcamp": `Bootcamp | ${SITE_NAME}`,
   "/bootcamp/politica-de-privacidad": `Política de privacidad del Bootcamp Ad Astra | ${SITE_NAME}`,
+  "/privacidad": `Privacidad de las inscripciones a actividades | ${SITE_NAME}`,
   "/politica-de-privacidad-asociados": "Política de privacidad de asociados | Ad Astra UC3M",
   "/inscripcion/politica-de-privacidad": "Política de privacidad de la inscripción | Ad Astra UC3M",
 };
 
 const ROUTE_DESCRIPTIONS = {
+  "/space-forum": "Inscríbete al Space Forum de Ad Astra UC3M.",
+  "/privacidad":
+    "Información sobre el tratamiento de datos de las inscripciones a actividades de Ad Astra UC3M, su conservación y tus derechos.",
   "/politica-de-privacidad-asociados":
     "Política de privacidad de Ad Astra UC3M: inscripción y gestión interna, Talent Database y contenidos audiovisuales. Versión 1.0, de 10 de octubre de 2026.",
   "/inscripcion/politica-de-privacidad": REGISTRATION_PRIVACY_DESCRIPTION,

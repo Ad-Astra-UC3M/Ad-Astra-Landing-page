@@ -1,6 +1,7 @@
 import React from "react";
 
 export const PearlButton = ({
+  as: Component = "button",
   label = "Pearl Button",
   className = "",
   ...props
@@ -99,13 +100,13 @@ export const PearlButton = ({
             0 1rem 1rem -0.6rem rgba(0, 0, 0, 0.8);
         }
       `}</style>
-      <button className={`pearl-button ${className}`} {...props}>
+      <Component className={`pearl-button ${className}`} {...props}>
         <div className="wrap">
           <p>
             {label}
           </p>
         </div>
-      </button>
+      </Component>
     </>
   );
 };

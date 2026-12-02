@@ -3,12 +3,14 @@ export const sectionLinks = {
 	projects: "/#projects",
 	sponsors: "/sponsors",
 	about: "/#about",
+	team: "/team",
 	join: "/join",
+	spaceForum: "/space-forum",
 };
 
 export const projectLinks = {
 	sigma: "/?project=sigma#projects",
-	"rocket-a4": "/?project=rocket-a4#projects",
+	"ascend-a4": "/?project=ascend-a4#projects",
 	"jet-engine": "/?project=jet-engine#projects",
 };
 

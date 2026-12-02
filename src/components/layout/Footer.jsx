@@ -13,14 +13,14 @@ const footerSections = [
 		title: "Proyectos",
 		links: [
 			{ label: "SIGMA", to: projectLinks["sigma"] },
-			{ label: "Rocket A4", to: projectLinks["rocket-a4"] },
+			{ label: "Ascend A4", to: projectLinks["ascend-a4"] },
 			{ label: "Jet Engine", to: projectLinks["jet-engine"] },
 		],
 	},
 	{
 		title: "Asociación",
 		links: [
-			{ label: "Equipo", to: sectionLinks.about },
+			{ label: "Equipo", to: sectionLinks.team },
 			{ label: "Únete", to: sectionLinks.join },
 		],
 	},

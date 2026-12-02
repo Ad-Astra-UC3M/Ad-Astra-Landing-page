@@ -9,7 +9,10 @@ import HomePage from "../routes/home/HomePage.jsx";
 import RegistrationPrivacyPolicyPage from "../routes/inscripcion/RegistrationPrivacyPolicyPage.jsx";
 import JoinPage from "../routes/join/JoinPage.jsx";
 import WhatsAppJoinPage from "../routes/whatsapp/WhatsAppJoinPage.jsx";
+import TeamPage from "../routes/team/TeamPage.jsx";
 import SponsorsPage from "../routes/sponsors/SponsorsPage.jsx";
+import ActivitiesPrivacyPolicyPage from "../routes/privacidad/ActivitiesPrivacyPolicyPage.jsx";
+import SpaceForumPage from "../routes/space-forum/SpaceForumPage.jsx";
 
 const router = createBrowserRouter([
     {
@@ -25,19 +28,25 @@ const router = createBrowserRouter([
                 element: <Navigate to="/?project=sigma#projects" replace />,
             },
             {
+                path: "projects/ascend-a4",
+                element: <Navigate to="/?project=ascend-a4#projects" replace />,
+            },
+            {
                 path: "projects/rocket-a4",
-                element: <Navigate to="/?project=rocket-a4#projects" replace />,
+                element: <Navigate to="/?project=ascend-a4#projects" replace />,
             },
             {
                 path: "projects/jet-engine",
                 element: <Navigate to="/?project=jet-engine#projects" replace />,
             },
-            { path: "team", element: <Navigate to="/#about" replace /> },
+            { path: "team", element: <TeamPage /> },
             { path: "join", element: <JoinPage /> },
+            { path: "space-forum", element: <SpaceForumPage /> },
             { path: "unirse-whatsapp", element: <WhatsAppJoinPage /> },
             { path: "sponsors", element: <SponsorsPage /> },
             { path: "bootcamp", element: <BootcampPage /> },
             { path: "bootcamp/politica-de-privacidad", element: <BootcampPrivacyPolicyPage /> },
+            { path: "privacidad", element: <ActivitiesPrivacyPolicyPage /> },
             { path: "politica-de-privacidad-asociados", element: <AssociatesPrivacyPolicyPage /> },
             { path: "inscripcion/politica-de-privacidad", element: <RegistrationPrivacyPolicyPage /> },
         ]

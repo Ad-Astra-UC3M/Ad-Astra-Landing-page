@@ -1,6 +1,5 @@
 import HeroSection from "./sections/HeroSection.jsx";
 import ProjectsPreviewSection from "./sections/ProjectsPreviewSection.jsx";
-import BootcampArea from "./sections/BootcampArea.jsx";
 import TeamPreviewSection from "./sections/TeamPreviewSection.jsx";
 import TechnicalAreasSection from "./sections/TechnicalAreasSection.jsx";
 import CompetitionsTimelineSection from "./sections/CompetitionsTimelineSection.jsx";
@@ -13,7 +12,6 @@ export default function HomePage() {
 		<>
 			<HeroSection />
 			<AboutUsPreviewSection />
-			{/* <BootcampArea /> */}
 			<ProjectsPreviewSection />
 			<TeamPreviewSection />
 			<TechnicalAreasSection />
