@@ -17,6 +17,7 @@ const ROUTE_TITLES = {
   "/projects/jet-engine": `Jet Engine | ${SITE_NAME}`,
   "/team": `Equipo | ${SITE_NAME}`,
   "/join": "Formulario de inscripción al Bootcamp Ad Astra UC3M",
+  "/space-forum": `Inscripción al Space Forum | ${SITE_NAME}`,
   "/unirse-whatsapp": `Únete a WhatsApp | ${SITE_NAME}`,
   "/sponsors": `Colabora con Ad Astra | ${SITE_NAME}`,
   "/bootcamp": `Bootcamp | ${SITE_NAME}`,
@@ -27,6 +28,7 @@ const ROUTE_TITLES = {
 };
 
 const ROUTE_DESCRIPTIONS = {
+  "/space-forum": "Inscríbete al Space Forum de Ad Astra UC3M.",
   "/privacidad":
     "Información sobre el tratamiento de datos de las inscripciones a actividades de Ad Astra UC3M, su conservación y tus derechos.",
   "/politica-de-privacidad-asociados":

@@ -12,7 +12,7 @@ export default function RootLayout() {
 
   const location = useLocation();
 
-  const isJoinPage = location.pathname === "/join";
+  const isJoinPage = location.pathname === "/join" || location.pathname === "/space-forum";
   const isEmbeddedPage = location.pathname === "/unirse-whatsapp";
 
   return (

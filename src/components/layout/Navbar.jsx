@@ -62,7 +62,7 @@ export default function Navbar() {
 	return (
 		<header
 			onClickCapture={handleNavigationClick}
-			className={`fixed top-0 left-0 right-0 z-999 flex h-16 w-[90%] items-center gap-2 m-auto bg-astra-cream text-brand-ink px-4 md:px-8 min-[890px]:gap-0 rounded-lg border my-4
+			className={`fixed top-0 left-0 right-0 z-999 flex h-16 w-[90%] items-center gap-2 m-auto bg-astra-cream text-brand-ink px-4 md:px-8 min-[1160px]:gap-0 rounded-lg border my-4
 			transition-transform duration-300 ${hidden ? "-translate-y-2/1" : "translate-y-0"}`}
 		>
 			<div className="flex h-full min-w-0 flex-1 items-center justify-start">
@@ -79,14 +79,14 @@ export default function Navbar() {
 					/>
 				</Link>
 			</div>
-			<div className="hidden flex-1 justify-center min-[890px]:flex">
+			<div className="hidden flex-1 justify-center min-[1160px]:flex">
 				<DesktopNavbar />
 			</div>
 			<div className="flex flex-1 justify-end">
-				<div className="hidden min-[890px]:block">
+				<div className="hidden min-[1160px]:block">
 					<JoinButton />
 				</div>
-				<div className="min-[890px]:hidden">
+				<div className="min-[1160px]:hidden">
 					<MobileNavbar />
 				</div>
 			</div>
@@ -128,13 +128,15 @@ export function MobileNavbar() {
 function JoinButton() {
 	return (
 		<Link
-			to={sectionLinks.join}
+			to={sectionLinks.spaceForum}
 			className={[
 				navLinkClassName,
-				"min-h-11 shrink-0 whitespace-nowrap rounded-lg bg-brand-ink px-3 py-2 text-sm text-brand-surface sm:px-4 sm:text-base min-[890px]:min-h-0",
+				"min-h-11 shrink-0 rounded-lg bg-brand-ink px-3 py-2 text-sm text-brand-surface sm:px-4 sm:text-base min-[1160px]:min-h-0",
 			].join(" ")}
 		>
-			Únete
+			<span className="text-center leading-tight sm:whitespace-nowrap">
+				Apúntate al <span className="block sm:inline">Space Forum</span>
+			</span>
 		</Link>
 	);
 }

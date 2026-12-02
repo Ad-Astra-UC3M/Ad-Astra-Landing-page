@@ -12,6 +12,7 @@ import WhatsAppJoinPage from "../routes/whatsapp/WhatsAppJoinPage.jsx";
 import SponsorsPage from "../routes/sponsors/SponsorsPage.jsx";
 import TeamPage from "../routes/team/TeamPage.jsx";
 import ActivitiesPrivacyPolicyPage from "../routes/privacidad/ActivitiesPrivacyPolicyPage.jsx";
+import SpaceForumPage from "../routes/space-forum/SpaceForumPage.jsx";
 
 const router = createBrowserRouter([
     {
@@ -40,6 +41,7 @@ const router = createBrowserRouter([
             },
             { path: "team", element: <TeamPage /> },
             { path: "join", element: <JoinPage /> },
+            { path: "space-forum", element: <SpaceForumPage /> },
             { path: "unirse-whatsapp", element: <WhatsAppJoinPage /> },
             { path: "sponsors", element: <SponsorsPage /> },
             { path: "bootcamp", element: <BootcampPage /> },

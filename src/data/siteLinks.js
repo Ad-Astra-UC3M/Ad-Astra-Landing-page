@@ -5,6 +5,7 @@ export const sectionLinks = {
 	about: "/#about",
 	team: "/team",
 	join: "/join",
+	spaceForum: "/space-forum",
 };
 
 export const projectLinks = {
