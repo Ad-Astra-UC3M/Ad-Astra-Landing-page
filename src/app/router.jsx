@@ -11,6 +11,7 @@ import JoinPage from "../routes/join/JoinPage.jsx";
 import WhatsAppJoinPage from "../routes/whatsapp/WhatsAppJoinPage.jsx";
 import SponsorsPage from "../routes/sponsors/SponsorsPage.jsx";
 import TeamPage from "../routes/team/TeamPage.jsx";
+import ActivitiesPrivacyPolicyPage from "../routes/privacidad/ActivitiesPrivacyPolicyPage.jsx";
 
 const router = createBrowserRouter([
     {
@@ -43,6 +44,7 @@ const router = createBrowserRouter([
             { path: "sponsors", element: <SponsorsPage /> },
             { path: "bootcamp", element: <BootcampPage /> },
             { path: "bootcamp/politica-de-privacidad", element: <BootcampPrivacyPolicyPage /> },
+            { path: "privacidad", element: <ActivitiesPrivacyPolicyPage /> },
             { path: "politica-de-privacidad-asociados", element: <AssociatesPrivacyPolicyPage /> },
             { path: "inscripcion/politica-de-privacidad", element: <RegistrationPrivacyPolicyPage /> },
         ]
