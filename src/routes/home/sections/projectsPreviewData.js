@@ -102,7 +102,7 @@ export const projectsPreviewData = [
 	{
 		slug: "ascend-a4",
 		image: { route: rocketA4Image, alt: "Concepto visual de Ascend A4" },
-		topHeading: "03 · COHETERÍA",
+		topHeading: "03 · LANZADORES",
 		projectName: "ASCEND A4",
 		longName: "Cohete universitario de competición",
 		slogan: "UNA MISIÓN COMPLETA EXIGE QUE CADA SISTEMA FUNCIONE COMO UNO.",
