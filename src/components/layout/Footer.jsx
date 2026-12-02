@@ -20,7 +20,7 @@ const footerSections = [
 	{
 		title: "Asociación",
 		links: [
-			{ label: "Equipo", to: sectionLinks.about },
+			{ label: "Equipo", to: sectionLinks.team },
 			{ label: "Únete", to: sectionLinks.join },
 		],
 	},

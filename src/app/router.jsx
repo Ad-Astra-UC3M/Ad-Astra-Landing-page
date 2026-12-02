@@ -9,7 +9,6 @@ import HomePage from "../routes/home/HomePage.jsx";
 import RegistrationPrivacyPolicyPage from "../routes/inscripcion/RegistrationPrivacyPolicyPage.jsx";
 import JoinPage from "../routes/join/JoinPage.jsx";
 import WhatsAppJoinPage from "../routes/whatsapp/WhatsAppJoinPage.jsx";
-import SponsorsPage from "../routes/sponsors/SponsorsPage.jsx";
 import TeamPage from "../routes/team/TeamPage.jsx";
 import ActivitiesPrivacyPolicyPage from "../routes/privacidad/ActivitiesPrivacyPolicyPage.jsx";
 import SpaceForumPage from "../routes/space-forum/SpaceForumPage.jsx";
@@ -43,7 +42,7 @@ const router = createBrowserRouter([
             { path: "join", element: <JoinPage /> },
             { path: "space-forum", element: <SpaceForumPage /> },
             { path: "unirse-whatsapp", element: <WhatsAppJoinPage /> },
-            { path: "sponsors", element: <SponsorsPage /> },
+            { path: "sponsors", element: <Navigate to="/#sponsors" replace /> },
             { path: "bootcamp", element: <BootcampPage /> },
             { path: "bootcamp/politica-de-privacidad", element: <BootcampPrivacyPolicyPage /> },
             { path: "privacidad", element: <ActivitiesPrivacyPolicyPage /> },
