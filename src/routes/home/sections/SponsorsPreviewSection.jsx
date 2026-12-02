@@ -1,15 +1,10 @@
 import { RocketIcon } from "lucide-react";
 import brandPoster from "../../../assets/about/brand-poster.png";
-import buildTogether from "../../../assets/about/build-together.png";
-import carryTheRocket from "../../../assets/about/carry-the-rocket.png";
-import planTheOrbit from "../../../assets/about/plan-the-orbit.png";
 import sharedHorizon from "../../../assets/about/shared-horizon.png";
 
-import burguers from "../../../assets/events/burguers.jpg";
-import cami from "../../../assets/events/cami.jpg";
-import presentacion from "../../../assets/events/presentacion.jpg";
-//import team from "../../../assets/events/team.jpg";
-//import launch from "../../../assets/events/launch.jpg";
+import burguers from "../../../assets/events/burguers.webp";
+import cami from "../../../assets/events/cami.webp";
+import presentacion from "../../../assets/events/presentacion.webp";
 
 import Button from "../../../components/ui/Button";
 import CursorBlob from "../../../components/ui/CursorBlob";
