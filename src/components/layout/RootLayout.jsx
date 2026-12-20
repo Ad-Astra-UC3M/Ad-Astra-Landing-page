@@ -18,8 +18,23 @@ export default function RootLayout() {
   return (
     <>
       <SeoManager />
-      {!isJoinPage && !isEmbeddedPage && <Navbar />}
-      <main>
+      {!isJoinPage && !isEmbeddedPage && (
+        <>
+          <a
+            href="#contenido-principal"
+            className="fixed top-4 left-4 z-[1000] -translate-y-[200%]
+              rounded-lg bg-astra-yellow px-5 py-3 font-semibold
+              text-brand-ink shadow-lg focus:translate-y-0
+              focus:outline-2 focus:outline-offset-2
+              focus:outline-brand-ink"
+          >
+            Saltar al contenido principal
+          </a>
+          <Navbar />
+        </>
+      )}
+
+      <main id="contenido-principal" tabIndex={-1}>
         <Outlet />
       </main>
       {!isJoinPage && !isEmbeddedPage && <Footer />}
