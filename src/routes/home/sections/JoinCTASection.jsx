@@ -29,21 +29,21 @@ export default function JoinCTASection() {
 
 				<div className="mt-10 flex w-full max-w-2xl flex-col justify-center gap-3 sm:w-auto sm:flex-row sm:gap-4">
 					<Button
-						to={sectionLinks.join}
+						href={getSponsorEmailLink()}
 						size="lg"
-						className="w-full active:scale-[0.98] sm:min-w-52 sm:w-auto"
+						className="w-full active:scale-[0.98] sm:min-w-64 sm:w-auto"
 					>
-						Únete a nosotros
+						Conviértete en sponsor
 					</Button>
 
 					<Button
-						href={getSponsorEmailLink()}
+						to={sectionLinks.team}
 						variant="outline"
 						color="brand"
 						size="lg"
 						className="w-full active:scale-[0.98] sm:min-w-64 sm:w-auto"
 					>
-						Colabora como sponsor
+						Conoce al equipo
 					</Button>
 				</div>
 			</div>

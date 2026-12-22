@@ -187,29 +187,29 @@ export default function HeroSection() {
 
           <div className="pointer-events-auto flex w-full max-w-72 flex-col items-stretch gap-3 md:w-auto md:max-w-none md:justify-self-end xl:flex-row xl:items-center xl:justify-end xl:gap-4">
             <Button
-              to={sectionLinks.join}
+              href={getSponsorEmailLink()}
               size="md"
               className="w-full md:w-auto md:min-w-60"
             >
-              Únete a nosotros
-            </Button>
-            <Button
-              href={getSponsorEmailLink()}
-              variant="outline"
-              color="surface"
-              size="md"
-              className="w-full md:w-auto md:min-w-76"
-            >
-              Colabora como sponsor
+              Conviértete en sponsor
             </Button>
             <Button
               to={sectionLinks.projects}
+              variant="outline"
+              color="surface"
+              size="md"
+              className="w-full md:w-auto md:min-w-60"
+            >
+              Ver proyectos
+            </Button>
+            <Button
+              to={sectionLinks.team}
               variant="ghost"
               color="surface"
               size="md"
               className="w-full md:w-auto"
             >
-              Ver proyectos →
+              Conoce al equipo →
             </Button>
           </div>
         </div>

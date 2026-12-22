@@ -5,7 +5,7 @@ import navItems from "../../data/navItems";
 import LogoMark from "../../assets/navbar-logo.svg";
 import NavDropdown from "./NavDropdown";
 import { useEffect, useState, useRef } from "react";
-import { sectionLinks } from "../../data/siteLinks";
+import { AVATAR_URL, sectionLinks } from "../../data/siteLinks";
 
 
 
@@ -84,7 +84,7 @@ export default function Navbar() {
 			</div>
 			<div className="flex flex-1 justify-end">
 				<div className="hidden min-[1160px]:block">
-					<JoinButton />
+					<AvatarButton />
 				</div>
 				<div className="min-[1160px]:hidden">
 					<MobileNavbar />
@@ -119,24 +119,24 @@ export function DesktopNavbar() {
 export function MobileNavbar() {
 	return (
 		<div className="flex items-center gap-1.5 sm:gap-4">
-			<JoinButton />
+			<AvatarButton />
 			<HamburgerMenu links={navItems} />
 		</div>
 	);
 }
 
-function JoinButton() {
+function AvatarButton() {
 	return (
-		<Link
-			to={sectionLinks.spaceForum}
+		<a
+			href={AVATAR_URL}
 			className={[
 				navLinkClassName,
 				"min-h-11 shrink-0 rounded-lg bg-brand-ink px-3 py-2 text-sm text-brand-surface sm:px-4 sm:text-base min-[1160px]:min-h-0",
 			].join(" ")}
 		>
 			<span className="text-center leading-tight sm:whitespace-nowrap">
-				Apúntate al <span className="block sm:inline">Space Forum</span>
+				Crea tu <span className="block sm:inline">propio avatar</span>
 			</span>
-		</Link>
+		</a>
 	);
 }

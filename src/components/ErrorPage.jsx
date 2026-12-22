@@ -1,8 +1,7 @@
 import Button from "./ui/Button.jsx";
 import RocketFlappyGame from "./RocketFlappyGame.jsx";
 import Footer from "./layout/Footer.jsx";
-
-const AVATAR_URL = "https://avatar.adastrauc3m.es/";
+import { AVATAR_URL } from "../data/siteLinks";
 
 export default function ErrorPage() {
   return (
