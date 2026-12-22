@@ -1,3 +1,5 @@
+export const AVATAR_URL = "https://avatar.adastrauc3m.es/";
+
 export const sectionLinks = {
 	home: "/#home",
 	projects: "/#projects",

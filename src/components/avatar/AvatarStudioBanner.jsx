@@ -2,6 +2,7 @@ import { ArrowUpRight } from "lucide-react";
 import Button from "../ui/Button";
 import TextSpanWrapper from "../ui/TextSpanWrapper";
 import brandSymbol from "../../assets/logo_no_text.svg";
+import { AVATAR_URL } from "../../data/siteLinks";
 import FaceMarquee from "./FaceMarquee";
 import "./avatar-studio-banner.css";
 
@@ -21,7 +22,7 @@ export default function AvatarStudioBanner() {
           Tu cara. Tu universo.
         </TextSpanWrapper>
         <p>Crea tu avatar y dale tu toque al universo Ad Astra.</p>
-        <Button href="https://avatar.adastrauc3m.es/" color="accent" size="lg" className="avatar-studio-link">
+        <Button href={AVATAR_URL} color="accent" size="lg" className="avatar-studio-link">
           Crear mi avatar <ArrowUpRight size={19} aria-hidden="true" />
         </Button>
       </div>
