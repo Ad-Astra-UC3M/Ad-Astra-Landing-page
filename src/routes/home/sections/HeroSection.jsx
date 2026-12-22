@@ -189,7 +189,7 @@ export default function HeroSection() {
             <Button
               href={getSponsorEmailLink()}
               size="md"
-              className="w-full md:w-auto md:min-w-60"
+              className="w-full border border-transparent md:w-auto md:min-w-60"
             >
               Conviértete en sponsor
             </Button>
