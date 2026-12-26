@@ -6,15 +6,24 @@ import {
   useState,
 } from "react";
 import { Canvas } from "@react-three/fiber";
+import { Snowflake } from "lucide-react";
+import { useLocation } from "react-router";
 import * as THREE from "three";
 
 import AnimatedWordmark from "../../../components/brand/AnimatedWordmark";
 import Button from "../../../components/ui/Button";
+import ChristmasSnowCanvas from "../components/ChristmasSnowCanvas";
 import EarthLoadingFallback from "../components/EarthLoadingFallback";
 import InteractiveModel from "../components/InteractiveModel";
 import StarfieldCanvas from "../components/earth/StarfieldCanvas";
 import useEarthMotionControl from "../components/earth/useEarthMotionControl";
 import useReducedMotion from "../components/earth/useReducedMotion";
+import {
+	getSnowSeasonOverride,
+	isSnowSeasonActive,
+	readSnowDisabledPreference,
+	writeSnowDisabledPreference,
+} from "../components/snowSeason";
 import { getSponsorEmailLink, sectionLinks } from "../../../data/siteLinks";
 
 function getMotionHint(status) {
@@ -74,9 +83,15 @@ class HeroCanvasErrorBoundary extends Component {
 }
 
 export default function HeroSection() {
+  const location = useLocation();
   const [earthIntroStarted, setEarthIntroStarted] = useState(false);
   const [sceneReady, setSceneReady] = useState(false);
   const [sceneUnavailable, setSceneUnavailable] = useState(false);
+  const snowOverride = getSnowSeasonOverride(location.search);
+  const snowSeasonActive = isSnowSeasonActive(new Date(), location.search);
+  const [snowDisabled, setSnowDisabled] = useState(() =>
+    snowOverride === true ? false : readSnowDisabledPreference(),
+  );
   const reducedMotion = useReducedMotion();
   const motionControl = useEarthMotionControl({ reducedMotion });
   const { status: motionStatus, activateFromGesture } = motionControl;
@@ -89,10 +104,18 @@ export default function HeroSection() {
     () => setSceneUnavailable(true),
     [],
   );
+  const handleToggleSnow = useCallback(() => {
+    setSnowDisabled((previous) => {
+      const next = !previous;
+      writeSnowDisabledPreference(next);
+      return next;
+    });
+  }, []);
   const configureCanvas = useCallback(({ gl }) => {
     gl.setClearColor(0x000000, 0);
   }, []);
 
+  const showSnow = snowSeasonActive && !snowDisabled;
   const motionHint = getMotionHint(motionStatus);
   const motionActionLabel =
     motionStatus === "no-data"
@@ -166,6 +189,38 @@ export default function HeroSection() {
       </p>
 
       <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_center,transparent_50%,rgba(0,0,8,0.42)_100%)]" />
+
+      {showSnow && <ChristmasSnowCanvas />}
+
+      {snowSeasonActive && (
+        <button
+          type="button"
+          onClick={handleToggleSnow}
+          aria-pressed={showSnow}
+          aria-label={
+            showSnow
+              ? "Desactivar nieve navideña"
+              : "Activar nieve navideña"
+          }
+          className={[
+            "absolute right-[5%] z-20 inline-flex min-h-11 items-center gap-2 rounded-lg border px-3.5 py-2 font-astra-serif text-sm text-brand-surface shadow-[0_8px_24px_rgba(0,0,0,0.28)] backdrop-blur-sm transition-colors duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-accent",
+            motionHint ? "top-40 sm:top-24" : "top-24",
+            showSnow
+              ? "border-brand-soft/40 bg-brand-ink/80 hover:border-brand-accent/70 hover:bg-brand-ink hover:text-brand-accent"
+              : "border-brand-surface/25 bg-brand-ink/65 text-brand-surface/80 hover:border-brand-soft/60 hover:bg-brand-ink/85 hover:text-brand-surface",
+          ].join(" ")}
+        >
+          <Snowflake
+            className={
+              showSnow
+                ? "h-4 w-4 shrink-0 text-brand-accent"
+                : "h-4 w-4 shrink-0 text-brand-soft/70"
+            }
+            aria-hidden="true"
+          />
+          <span>{showSnow ? "Quitar nieve" : "Activar nieve"}</span>
+        </button>
+      )}
 
       <EarthLoadingFallback
         onExitStart={handleEarthIntroStart}
