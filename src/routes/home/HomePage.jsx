@@ -1,4 +1,4 @@
-import ChristmasSnowLayer from "./components/ChristmasSnowLayer.jsx";
+import ChristmasSnow from "./components/ChristmasSnow.jsx";
 import HeroSection from "./sections/HeroSection.jsx";
 import ProjectsPreviewSection from "./sections/ProjectsPreviewSection.jsx";
 import TeamPreviewSection from "./sections/TeamPreviewSection.jsx";
@@ -11,7 +11,7 @@ import JoinCTASection from "./sections/JoinCTASection.jsx";
 export default function HomePage() {
 	return (
 		<>
-			<ChristmasSnowLayer />
+			<ChristmasSnow />
 			<HeroSection />
 			<AboutUsPreviewSection />
 			<ProjectsPreviewSection />
