@@ -15,9 +15,13 @@ function isChristmasSeason() {
 
 export default function ChristmasSnow() {
 	const reducedMotion = useReducedMotion();
-	const [snowActive, setSnowActive] = useState(
-		localStorage.getItem("snow-disabled") !== "true",
-	);
+	const [snowActive, setSnowActive] = useState(() => {
+		try {
+			return localStorage.getItem("snow-disabled") !== "true";
+		} catch {
+			return true;
+		}
+	});
 
 	if (!SNOW_ENABLED || !isChristmasSeason() || reducedMotion) {
 		return null;
@@ -26,7 +30,11 @@ export default function ChristmasSnow() {
 	const handleToggle = () => {
 		const next = !snowActive;
 		setSnowActive(next);
-		localStorage.setItem("snow-disabled", next ? "false" : "true");
+		try {
+			localStorage.setItem("snow-disabled", next ? "false" : "true");
+		} catch {
+			// Si el navegador bloquea localStorage, el botón sigue funcionando en esta visita
+		}
 	};
 
 	return (
